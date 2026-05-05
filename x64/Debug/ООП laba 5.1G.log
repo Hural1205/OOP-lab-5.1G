@@ -1,0 +1,15 @@
+﻿  Alcohol.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.1G\ООП laba 5.1G\Liquid.h(29,9): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Alcohol.cpp')
+  
+  Liquid.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.1G\ООП laba 5.1G\Liquid.h(29,9): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Liquid.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.1G\ООП laba 5.1G\Liquid.cpp(40,1): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  Source.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.1G\ООП laba 5.1G\Liquid.h(29,9): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+  Generating Code...
+  ООП laba 5.1G.vcxproj -> C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.1G\x64\Debug\ООП laba 5.1G.exe
